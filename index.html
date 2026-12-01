@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="claude:viewport-fit-sides" content="cover">
+  <title>Final Touch</title>
+  <meta name="description" content="Final Touch by GCUBE Audio, the all-in-one plugin for mastering beats. VST3 and AU for Windows and macOS.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="hero" id="top">
+  <video id="heroVideo" autoplay muted loop playsinline poster="assets/img/poster.jpg">
+    <source src="assets/video/console.mp4" type="video/mp4">
+  </video>
+  <div class="hero__shade"></div>
+
+  <div class="topbar pad">
+    <a class="brand" href="#top">GCUBE Audio</a>
+    <nav class="nav">
+      <a href="#trial">Free trial</a>
+      <a href="#license">License</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn--sm" href="https://test.checkout.dodopayments.com/session/cks_0Nt77lg3y0WNgi1AYUW1N">Buy license</a>
+    </nav>
+  </div>
+
+  <div class="hero__main pad">
+    <h1>Final<br>Touch</h1>
+    <div class="hero__side">
+      <p>The all-in-one plugin for mastering beats. Put it on your master bus and finish the track in one window.</p>
+      <div class="hero__ctas">
+        <a class="btn" href="https://test.checkout.dodopayments.com/session/cks_0Nt77lg3y0WNgi1AYUW1N">Buy license, $39</a>
+        <a class="btn btn--line" href="#trial"><span>Try it free</span></a>
+      </div>
+      <p class="hero__formats">VST3 and AU for Windows and macOS. Version 1.0.0.</p>
+    </div>
+  </div>
+
+  <div class="compare pad">
+    <div class="compare__head"><span>Your bounce</span><span>With Final Touch</span></div>
+    <div class="compare__wave" id="compareWave">
+      <svg class="compare__before" id="waveBefore" aria-hidden="true"></svg>
+      <svg class="compare__after" id="waveAfter" aria-hidden="true"></svg>
+      <div class="compare__handle"></div>
+      <input type="range" id="compareSplit" min="0" max="100" value="50" step="0.5" aria-label="Compare before and after">
+    </div>
+    <div class="compare__foot"><span>Drag the handle to compare</span><span>Illustration of a mastered waveform</span></div>
+  </div>
+</header>
+
+<main>
+  <section class="band trial pad" id="trial">
+    <div class="wrap">
+      <div>
+        <h2>Try it on your own beats first</h2>
+        <p class="trial__lead">Download the installer for your system and run it. No account, no signup.</p>
+      </div>
+      <div class="downloads">
+        <div class="download">
+          <h3>Windows</h3>
+          <p>VST3, <span class="num">v1.0.0</span></p>
+          <a class="btn btn--line" href="#trial"><span>Download</span></a>
+        </div>
+        <div class="download">
+          <h3>macOS</h3>
+          <p>VST3 and AU, <span class="num">v1.0.0</span></p>
+          <a class="btn btn--line" href="#trial"><span>Download</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band license pad" id="license">
+    <div class="wrap">
+      <div>
+        <h2>Pay once and keep it for good</h2>
+        <div class="price">$39</div>
+        <p class="price__note">USD, one time</p>
+      </div>
+      <div>
+        <ul class="perks">
+          <li>Your license key arrives by email</li>
+          <li>The key never expires</li>
+          <li>Future versions of Final Touch included</li>
+          <li>Unlock up to 3 devices at once</li>
+        </ul>
+        <a class="btn" href="https://test.checkout.dodopayments.com/session/cks_0Nt77lg3y0WNgi1AYUW1N">Buy license</a>
+        <p class="license__merchant">Checkout handled by Dodo Payments, merchant of record. No subscription.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band faq pad" id="faq">
+    <div class="wrap">
+      <div class="faq__head">
+        <h2>Questions before you buy</h2>
+        <p>Each question is a region on the timeline. Let it play, or click one.</p>
+      </div>
+
+      <div class="session">
+        <div class="session__ruler" aria-hidden="true"><span>1</span><span>5</span><span>9</span><span>13</span></div>
+        <div class="session__lane" id="faqLane" role="tablist" aria-label="Questions"></div>
+        <div class="session__playhead" id="faqPlayhead" aria-hidden="true"></div>
+      </div>
+
+      <div class="answer" id="faqAnswer" role="tabpanel" aria-live="polite">
+        <h3 id="faqQuestion"></h3>
+        <p id="faqText"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer pad">
+  <div class="wrap">
+    <div class="footer__brand">GCUBE Audio</div>
+    <div>
+      <h3>Final Touch</h3>
+      <a href="#trial">Free trial</a>
+      <a href="#license">License</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div>
+      <h3>Support</h3>
+      <p>Use the customer portal link in your purchase email to manage your devices.</p>
+    </div>
+    <p class="footer__legal">© 2026 GCUBE Audio. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="assets/js/hero.js"></script>
+<script src="assets/js/compare.js"></script>
+<script src="assets/js/faq.js"></script>
+</body>
+</html>
